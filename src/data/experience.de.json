@@ -4,6 +4,7 @@
     "date": "seit Dezember 2026",
     "title": "AI Software Engineer",
     "company": "i22 · Bonn · Remote first",
+    "url": "https://i22.ai",
     "impact": "Hier treffen 30 Jahre Web-Erfahrung auf AI-first-Entwicklung. Ich übersetze zwischen Kundschaft, Design und Code – so, wie ich es im Hörsaal und am Podcast-Mikrofon gelernt habe. Das Ziel bleibt: Frontends, die nicht frustrieren."
   },
   {
@@ -11,6 +12,7 @@
     "date": "Juli 2015 – September 2026",
     "title": "Lehrbeauftragter Digital Environments",
     "company": "HAWK – Hochschule für Angewandte Wissenschaft und Kunst · Fakultät Gestaltung Hildesheim · freiberuflicher Lehrauftrag",
+    "url": "https://www.hawk.de/de/hochschule/fakultaeten/gestaltung",
     "impact": "Studierende lernen, digitale Erlebnisse mit Code zu gestalten, die Menschen nicht frustrieren – sondern begeistern. 11 Jahre, ~660 Studierende in 22 Semestern."
   },
   {
@@ -18,6 +20,7 @@
     "date": "Februar 2021 – September 2026",
     "title": "Senior Frontend Engineer (Consultant)",
     "company": "IT-P · Hannover · 100 % Remote",
+    "url": "https://www.it-p.de",
     "impact": "Vom ersten Mockup bis zum fertigen Frontend – ich konzipierte, gestaltete und baute Produkte, die Millionen Menschen täglich nutzen. Mobile First, Responsive, und mit einem UI, das nicht frustriert. Nationale Reichweite, volle Verantwortung von Anfang bis Ende."
   },
   {
@@ -25,6 +28,7 @@
     "date": "Mai 2018 – Dezember 2022",
     "title": "Lauftrainer",
     "company": "Lauftrainer David · Hannover · Founder",
+    "url": "https://lauftrainer-david.de",
     "impact": "Aus Einsteigenden wurden Laufende. Aus Laufenden Marathonfinisher. Alle verbesserten ihre Technik – und kamen motivierter zurück, als sie gegangen waren."
   },
   {
@@ -39,6 +43,7 @@
     "date": "Oktober 2016 – September 2017",
     "title": "Dozent Creative Coder (IHK)",
     "company": "Dr. Buhmann Schule · Hannover · freiberuflicher Lehrauftrag",
+    "url": "https://buhmann.de",
     "impact": "Nicht nur Studierende lernten HTML und CSS – auch das Kollegium. Wissen weiterzugeben war von Anfang an Teil meiner DNA."
   },
   {
@@ -46,6 +51,7 @@
     "date": "November 2013 – April 2015",
     "title": "Senior Frontend Developer",
     "company": "Neoskop · Hannover",
+    "url": "https://www.neoskop.de",
     "impact": "Saubere Dokumentation und klare GitHub-Strukturen sorgten dafür, dass jeder im Team jederzeit jedes Projekt übernehmen konnte – ohne Reibung, ohne Rückfragen."
   },
   {
@@ -53,6 +59,7 @@
     "date": "Januar 2010 – Oktober 2013",
     "title": "Lead Frontend Developer",
     "company": "t3n Magazin · Hannover",
+    "url": "https://t3n.de",
     "impact": "Verantwortung für das komplette Frontend einer der bekanntesten Tech-Marken im DACH-Raum – von der Architektur bis zur letzten Zeile CSS. Ich habe eigene Tech-Artikel verfasst, den Videopodcast TechnikLOAD gegründet und auf YouTube etabliert."
   },
   {
@@ -60,6 +67,7 @@
     "date": "Februar 2008 – Dezember 2009",
     "title": "Teamlead Frontend Developer",
     "company": "RpunktDesign Werbeagentur · Hannover",
+    "url": "https://rpunkt.de",
     "impact": "Vom ersten Kundengespräch bis zur fertigen Website – Konzeption, Design, Frontend und Backend aus einer Hand. Die Agentur bekam mit mir einen Ansprechpartner, der den kompletten Prozess verstand und verantwortete."
   },
   {
@@ -67,6 +75,7 @@
     "date": "August 2007 – Februar 2008",
     "title": "Senior Frontend Developer",
     "company": "sevenload · Startup · Köln",
+    "url": "https://de.wikipedia.org/wiki/Sevenload",
     "impact": "Ich war verantwortlich für das gesamte Frontend eines der größten deutschen Videoportale – inklusive vollständigem Redesign vor dem erfolgreichen Exit an BURDA. White-Label-Lösungen für namhafte Industriekundschaft zeigten: Das Produkt war skalierbar und fand Zuspruch."
   },
   {
@@ -95,6 +104,7 @@
     "date": "Juli 1996 – Juni 2000",
     "title": "Layouter, Mediengestalter, Zeichner und Redakteur",
     "company": "Zentrum Operative Information · Bundeswehr · Mayen (RLP)",
+    "url": "https://de.wikipedia.org/wiki/Zentrum_Operative_Kommunikation_der_Bundeswehr",
     "impact": "Im NATO-Auftrag während der SFOR-Mission gestaltete ich die Jugendzeitschrift MIRKO – eines der wichtigsten Medien der Friedensmission, verteilt an Jugendliche im Nachkriegs-Bosnien. Ein Musik- und Lifestyle-Magazin mit einer Mission: nationalistischen Tunnelblick überwinden, Toleranz fördern, Jugendliche in ihrer Heimat halten. Layout als Werkzeug für Frieden."
   },
   {
@@ -102,6 +112,7 @@
     "date": "Juli 1996 – Juni 2000",
     "title": "Art Director & Print Production",
     "company": "NATO (SFOR) · Sarajevo · Bosnien-Herzegowina",
+    "url": "https://de.wikipedia.org/wiki/SFOR",
     "impact": "Zweimal vor Ort im SFOR-Hauptquartier in Sarajevo – eingebettet in die multinationale CJICTF und später CJPOTF, mit Englisch als Arbeitssprache. Druckqualität der MIRKO in einer einheimischen Druckerei gesichert – und dem Herald of Progress, dem zweiten großen NATO-Printmedium der Mission, ein neues Gesicht gegeben. Gestaltung unter realen Bedingungen, mitten im Wiederaufbau eines Landes."
   },
   {
@@ -109,6 +120,7 @@
     "date": "Juli 1996 – Juni 2000",
     "title": "Lokalredakteur",
     "company": "Rhein-Zeitung · Andernach (RLP)",
+    "url": "https://www.rhein-zeitung.de",
     "impact": "Als Leihgabe der MIRKO-Redaktion lernte ich die Grundzüge des Journalismus – und brachte schnell eigene Akzente ein: mehrere Artikel, eine eigene Kolumne und ein Aufmacher im Lokalteil, der es bis ins Hauptblatt der Rhein-Zeitung schaffte. Kommunikation war schon immer meine Stärke."
   },
   {

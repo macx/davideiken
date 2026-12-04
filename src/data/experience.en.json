@@ -4,6 +4,7 @@
     "date": "since December 2026",
     "title": "AI Software Engineer",
     "company": "i22 · Bonn · Remote first",
+    "url": "https://i22.ai",
     "impact": "Here, 30 years of web experience meet AI-first development. I translate between clients, design, and code – the way I learned to in the lecture hall and at the podcast microphone. The goal stays the same: frontends that don't frustrate."
   },
   {
@@ -11,6 +12,7 @@
     "date": "July 2015 – September 2026",
     "title": "Lecturer Digital Environments",
     "company": "HAWK – University of Applied Sciences and Arts · Faculty of Design Hildesheim · Freelance Lecturer",
+    "url": "https://www.hawk.de/en/university/faculties/design",
     "impact": "Students learn to design digital experiences with code that don't frustrate people – but inspire them. 11 years, ~660 students in 22 semesters."
   },
   {
@@ -18,6 +20,7 @@
     "date": "February 2021 – September 2026",
     "title": "Senior Frontend Engineer (Consultant)",
     "company": "IT-P · Hanover · 100% Remote",
+    "url": "https://www.it-p.de",
     "impact": "From the first mockup to the finished frontend – I conceptualized, designed, and built products used by millions of people daily. Mobile First, Responsive, and with a UI that does not frustrate. National reach, full responsibility from start to finish."
   },
   {
@@ -25,6 +28,7 @@
     "date": "May 2018 – December 2022",
     "title": "Running Coach",
     "company": "Lauftrainer David · Hanover · Founder",
+    "url": "https://lauftrainer-david.de",
     "impact": "Beginners became runners. Runners became marathon finishers. Everyone improved their technique – and left more motivated than they arrived."
   },
   {
@@ -39,6 +43,7 @@
     "date": "October 2016 – September 2017",
     "title": "Lecturer Creative Coder (IHK)",
     "company": "Dr. Buhmann School · Hanover · Freelance Lecturer",
+    "url": "https://buhmann.de",
     "impact": "Not only did students learn HTML and CSS – colleagues did too. Sharing knowledge was part of my DNA from the very beginning."
   },
   {
@@ -46,6 +51,7 @@
     "date": "November 2013 – April 2015",
     "title": "Senior Frontend Developer",
     "company": "Neoskop · Hanover",
+    "url": "https://www.neoskop.de",
     "impact": "Clean documentation and clear GitHub structures ensured that anyone in the team could take over any project at any time – without friction, without questions."
   },
   {
@@ -53,6 +59,7 @@
     "date": "January 2010 – October 2013",
     "title": "Lead Frontend Developer",
     "company": "t3n Magazine · Hanover",
+    "url": "https://t3n.de",
     "impact": "Responsibility for the complete frontend of one of the best-known tech brands in the DACH region – from architecture to the last line of CSS. I wrote my own tech articles, founded the video podcast TechnikLOAD, and established it on YouTube."
   },
   {
@@ -60,6 +67,7 @@
     "date": "February 2008 – December 2009",
     "title": "Teamlead Frontend Developer",
     "company": "RpunktDesign Advertising Agency · Hanover",
+    "url": "https://rpunkt.de",
     "impact": "From the first client meeting to the finished website – conception, design, frontend, and backend from a single source. The agency gained a point of contact who understood and took responsibility for the entire process."
   },
   {
@@ -67,6 +75,7 @@
     "date": "August 2007 – February 2008",
     "title": "Senior Frontend Developer",
     "company": "sevenload · Startup · Cologne",
+    "url": "https://en.wikipedia.org/wiki/Sevenload",
     "impact": "I was responsible for the entire frontend of one of the largest German video portals – including a complete redesign before the successful exit to BURDA. White-label solutions for renowned industrial clients showed: The product was scalable and well-received."
   },
   {
@@ -95,6 +104,7 @@
     "date": "July 1996 – June 2000",
     "title": "Layout Artist, Media Designer, Illustrator and Editor",
     "company": "Center for Operative Information · Bundeswehr · Mayen (RLP)",
+    "url": "https://de.wikipedia.org/wiki/Zentrum_Operative_Kommunikation_der_Bundeswehr",
     "impact": "Commissioned by NATO during the SFOR mission, I designed the youth magazine MIRKO – one of the most important media of the peace mission, distributed to young people in post-war Bosnia. A music and lifestyle magazine with a mission: to overcome nationalist tunnel vision, promote tolerance, and keep young people in their homeland. Layout as a tool for peace."
   },
   {
@@ -102,6 +112,7 @@
     "date": "July 1996 – June 2000",
     "title": "Art Director & Print Production",
     "company": "NATO (SFOR) · Sarajevo · Bosnia and Herzegovina",
+    "url": "https://en.wikipedia.org/wiki/Stabilisation_Force_in_Bosnia_and_Herzegovina",
     "impact": "Twice on-site at the SFOR headquarters in Sarajevo – embedded in the multinational CJICTF and later CJPOTF, with English as the working language. Secured the print quality of MIRKO in a local printing plant – and gave the Herald of Progress, the second large NATO print medium of the mission, a new face. Design under real conditions, in the midst of rebuilding a country."
   },
   {
@@ -109,6 +120,7 @@
     "date": "July 1996 – June 2000",
     "title": "Local Editor",
     "company": "Rhein-Zeitung · Andernach (RLP)",
+    "url": "https://www.rhein-zeitung.de",
     "impact": "On loan from the MIRKO editorial office, I learned the basics of journalism – and quickly added my own accents: several articles, my own column, and a lead story in the local section that made it into the main edition of the Rhein-Zeitung. Communication has always been my strength."
   },
   {

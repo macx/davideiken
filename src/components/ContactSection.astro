@@ -16,6 +16,7 @@ const t =
         projects:
           "Du planst ein digitales Produkt oder willst wissen, wo AI in Marketing, Vertrieb oder Kundenservice Wert schafft? Solche Projekte setzen wir bei i22 um. Buche dir gern einen Termin unter ",
         direct: " oder richte deine Projektanfrage direkt an ",
+        newTab: "(öffnet in neuem Tab)",
         other:
           "Für alles andere, ob Podcast, Lehre oder Austausch übers Web: Schreib mir einfach.",
       }
@@ -23,6 +24,7 @@ const t =
         projects:
           "Planning a digital product, or wondering where AI creates value in your marketing, sales or customer service? That’s what we build at i22. Feel free to book a time at ",
         direct: " or send your project inquiry straight to ",
+        newTab: "(opens in a new tab)",
         other:
           "For everything else, be it podcast, teaching or a chat about the web: just drop me a message.",
       };
@@ -36,7 +38,10 @@ const t =
       {t.projects}<a
         href={meetingUrl}
         target="_blank"
-        rel="noopener">davideiken.de/meeting</a
+        rel="noopener"
+        >davideiken.de/meeting<span aria-hidden="true">&#x2197;</span><span
+          class="visually-hidden"> {t.newTab}</span
+        ></a
       >{t.direct}<a href={i22Url}>i22</a>.
     </p>
 
