@@ -41,6 +41,9 @@ test.describe("Homepage", () => {
 });
 
 test.describe("Contact Form", () => {
+  // Non-German browsers get redirected from "/" to "/en/" (see Layout.astro).
+  test.use({ locale: "de-DE" });
+
   test("should submit contact form successfully with mock API response", async ({
     page,
   }) => {
@@ -54,12 +57,11 @@ test.describe("Contact Form", () => {
     // Mock the contact form API route to prevent real email sending
     await page.route("**/api/contact/", async (route) => {
       expect(route.request().method()).toBe("POST");
-      const postData = route.request().postData();
-      expect(postData).toContain("name=E2E+Tester");
-      expect(postData).toContain("email=e2e%40test.com");
-      expect(postData).toContain(
-        "message=This+is+a+test+message+written+by+playwright+E2E+test.",
-      );
+      expect(route.request().postDataJSON()).toMatchObject({
+        name: "E2E Tester",
+        email: "e2e@test.com",
+        message: "This is a test message written by playwright E2E test.",
+      });
 
       await route.fulfill({
         status: 200,
@@ -86,6 +88,6 @@ test.describe("Contact Form", () => {
     const statusEl = form.locator("#formStatus");
     await expect(statusEl).toBeVisible();
     await expect(statusEl).toHaveClass(/success/);
-    await expect(statusEl).toContainText("Vielen Dank!"); // German success message check
+    await expect(statusEl).toContainText("Danke dir"); // German success message check
   });
 });
