@@ -330,6 +330,101 @@ const nameNote =
   }
 
   /* --- Desktop Layout --- */
+  /* Scroll-driven progress: the center line fills up to the middle of the
+     viewport, led by a bright head. It only moves while the user
+     scrolls, so there is no autoplaying motion (WCAG 2.2.2). */
+  @property --pulse-pos {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 0%;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      @keyframes line-pulse {
+        to {
+          --pulse-pos: 100%;
+        }
+      }
+
+      .center-line {
+        /* Timeline is named here so the pseudo-elements can follow it */
+        view-timeline: --line-pulse block;
+      }
+
+      .center-line::before,
+      .center-line::after {
+        content: "";
+        position: absolute;
+        inset-block: 0;
+        pointer-events: none;
+        animation: line-pulse linear both;
+        animation-timeline: --line-pulse;
+        /* 0% = line top at viewport center, 100% = line bottom there */
+        animation-range: entry 50% exit 50%;
+      }
+
+      /* Progress: everything above the head is filled in the primary
+         color, the head itself is a short, bright segment. */
+      .center-line::after {
+        inset-inline: 0;
+        background: linear-gradient(
+          to bottom,
+          var(--clr-primary) calc(var(--pulse-pos) - 1.5rem),
+          color-mix(in oklch, var(--clr-primary), white 55%)
+            calc(var(--pulse-pos) - 0.25rem),
+          transparent var(--pulse-pos)
+        );
+      }
+
+      /* When the head reaches the end of the line, a short wave rolls out
+         behind the bottom portrait. The portrait follows the line's own
+         timeline (shared via timeline-scope): exit 50% is the moment the
+         line's end passes the viewport middle -- in both layouts. Outline
+         and box-shadow are not clipped by the wrapper's overflow: hidden. */
+      .timeline-container {
+        timeline-scope: --line-pulse;
+      }
+
+      @keyframes avatar-wave {
+        0% {
+          outline-color: transparent;
+          outline-offset: 0;
+          box-shadow: 0 0 0 0 transparent;
+        }
+        10% {
+          outline-color: color-mix(in oklch, var(--clr-primary), transparent 20%);
+          box-shadow: 0 0 0 0.25rem
+            color-mix(in oklch, var(--clr-primary), transparent 85%);
+        }
+        100% {
+          outline-color: transparent;
+          outline-offset: 2.5rem;
+          box-shadow: 0 0 0 3.5rem transparent;
+        }
+      }
+
+      .avatar-bottom {
+        outline: 1.5px solid transparent;
+        animation: avatar-wave linear both;
+        animation-timeline: --line-pulse;
+        animation-range: exit 50% exit 85%;
+      }
+
+      /* Spark: an elongated lens of light at the head, drawn with a
+         positioned radial gradient -- no blur filter needed. */
+      .center-line::before {
+        inset-inline: -0.75rem;
+        background: radial-gradient(
+          0.5rem 2rem at 50% calc(var(--pulse-pos) - 0.75rem),
+          color-mix(in oklch, var(--clr-primary), white 70%),
+          color-mix(in oklch, var(--clr-primary), transparent 45%) 35%,
+          transparent
+        );
+      }
+    }
+  }
+
   @media (min-width: 768px) {
     .timeline-track {
       padding-block-start: var(--sp-xl);
