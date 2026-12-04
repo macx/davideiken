@@ -7,18 +7,25 @@ const title =
     ? "Lass uns ins Gespräch kommen."
     : "Let’s start a conversation.";
 
-const textPart1 =
-  locale === "de"
-    ? "Ich freue mich über einen unverbindlichen Austausch darüber, wie ich dein Team ergänzen kann. Buche dir gern einen Termin unter "
-    : "I’d love an open exchange about how I can complement your team. Feel free to book a time at ";
+const meetingUrl = "https://davideiken.de/meeting";
+const i22Url = "https://i22.ai";
 
-const linkUrl = "https://davideiken.de/meeting";
-const linkText = "davideiken.de/meeting";
-
-const textPart2 =
+const t =
   locale === "de"
-    ? ", oder schreib mir direkt."
-    : ", or just drop me a message.";
+    ? {
+        projects:
+          "Du planst ein digitales Produkt oder willst wissen, wo AI in Marketing, Vertrieb oder Kundenservice Wert schafft? Solche Projekte setzen wir bei i22 um. Buche dir gern einen Termin unter ",
+        direct: " oder richte deine Projektanfrage direkt an ",
+        other:
+          "Für alles andere, ob Podcast, Lehre oder Austausch übers Web: Schreib mir einfach.",
+      }
+    : {
+        projects:
+          "Planning a digital product, or wondering where AI creates value in your marketing, sales or customer service? That’s what we build at i22. Feel free to book a time at ",
+        direct: " or send your project inquiry straight to ",
+        other:
+          "For everything else, be it podcast, teaching or a chat about the web: just drop me a message.",
+      };
 ---
 
 <section id="contact" class="contact">
@@ -26,9 +33,14 @@ const textPart2 =
     <h2>{title}</h2>
 
     <p>
-      {textPart1}<a href={linkUrl} target="_blank" rel="noopener">{linkText}</a
-      >{textPart2}
+      {t.projects}<a
+        href={meetingUrl}
+        target="_blank"
+        rel="noopener">davideiken.de/meeting</a
+      >{t.direct}<a href={i22Url}>i22</a>.
     </p>
+
+    <p>{t.other}</p>
 
     <div class="contact-action">
       <ContactForm action="/api/contact/" />
