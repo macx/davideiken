@@ -2,7 +2,7 @@
 
 > AI Software Engineer with a frontend focus at i22: 30 years of web experience, working AI-first. User-centered, quality-minded, frustration-free.
 
-Hi, I'm David Eiken. For 30 years, I have been designing and building digital media. Today, I'm an **AI Software Engineer** with a frontend focus at i22.
+Hi, I'm David Eiken. For 30 years, I have been designing and building digital media. Today, I'm an **AI Software Engineer** with a frontend focus at **i22**.
 
 Starting in print, I made the transition to the web at the turn of the millennium. I taught myself HTML and CSS – long before YouTube or suitable degree programs. As a full-stack developer, I then covered concept, design, frontend, and backend for years. This view of the whole picture is the foundation I build on today.
 
