@@ -8,6 +8,7 @@ export interface Props {
   date: string;
   title: string;
   company: string;
+  url?: string;
   impact: string;
   type: "freelance" | "employed" | "education";
   isOffset?: boolean;
@@ -18,11 +19,21 @@ const {
   date,
   title,
   company,
+  url,
   impact,
   type,
   isOffset = false,
   gridRow,
 } = Astro.props;
+
+// Only the short company name becomes the link: the part before the first
+// " · " (location, engagement) and before a " – " long form, so
+// "HAWK – Hochschule …" links just "HAWK".
+const [companyName, ...companyDetails] = company.split(" · ");
+const [linkText, ...longName] = companyName.split(" – ");
+const companyRest =
+  (longName.length ? ` – ${longName.join(" – ")}` : "") +
+  (companyDetails.length ? ` · ${companyDetails.join(" · ")}` : "");
 
 // SVG Icons mapping for timeline types
 const ICONS = {
@@ -52,7 +63,9 @@ const TOOLTIPS = {
     </div>
     <div class="timeline-body">
       <h3 class="timeline-title">{title}</h3>
-      <p class="timeline-company">{company}</p>
+      <p class="timeline-company">
+        {url ? <a href={url}>{linkText}</a> : linkText}{companyRest}
+      </p>
       <div class="timeline-impact">
         <span class="impact-label">
           {type === "education" ? "LEARNINGS" : "IMPACT"}:

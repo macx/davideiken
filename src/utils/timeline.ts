@@ -3,6 +3,7 @@ interface TimelineItemData {
   date: string;
   title: string;
   company: string;
+  url?: string;
   impact: string;
 }
 
@@ -48,6 +49,7 @@ export function processTimelineData(data: TimelineItemData[]): ProcessedTimeline
       date: item.date,
       title: item.title,
       company: item.company,
+      url: item.url,
       impact: item.impact,
       isOffset: !!counterpart,
       gridRow: item.gridRow,
