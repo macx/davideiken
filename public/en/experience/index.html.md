@@ -2,13 +2,13 @@
 
 > Professional experience, timeline, and career milestones.
 
-Milestones of a journey spanning digital pioneering, stack consulting, and university teaching. My career trajectory shows how the web has evolved – from table layouts to agent workflows – and why a clean architecture and a frustration-free UX are more critical today than ever before.
+Milestones of a journey spanning digital pioneering, frontend engineering, and university teaching – from table layouts to AI-first development. The tools have changed, the standard hasn't: a clean architecture and a user experience that doesn't frustrate.
 
 ## Timeline of my professional milestones
 
-### from October 2026 – Next chapter, Senior Frontend Engineer · AI-native · Remote or hybrid
+### since December 2026 – AI Software Engineer, i22 · Bonn · Remote first
 
-Open to a team that takes frontend engineering with AI agents seriously. Available immediately.
+Here, 30 years of web experience meet AI-first development. I translate between clients, design, and code – the way I learned to in the lecture hall and at the podcast microphone. The goal stays the same: frontends that don't frustrate.
 
 ### July 2015 – September 2026 – Lecturer Digital Environments, HAWK – University of Applied Sciences and Arts · Faculty of Design Hildesheim · Freelance Lecturer
 

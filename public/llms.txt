@@ -1,15 +1,15 @@
 # David Eiken
 
-> Senior Frontend Engineer with an AI-native workflow, based in Minden, Germany. 30 years of experience in digital media, from print to full-stack web development. Today, AI agents write the code; David owns architecture, UX and quality. Available immediately – remote in Germany, hybrid and DACH on request.
+> AI Software Engineer with a frontend focus at i22 (Bonn, remote first), based in Minden, Germany. 30 years of experience in digital media, from print to full-stack web development. Works AI-first. Project inquiries are welcome via the contact form or directly at i22 (https://i22.ai).
 
-Formerly known as David Maciejewski. Focus areas: AI-native frontend engineering (spec-driven development, context engineering, multi-agent orchestration, agent skills, MCP), semantic HTML and accessibility, frustration-free UX, design systems. Technology-agnostic: Angular, React, Vue.js, Astro and others. Lecturer at HAWK Hildesheim for 11 years (~660 students), podcast pioneer since 2005 (Technikwürze). Languages: German (native), English.
+Formerly known as David Maciejewski. Focus areas: AI-first frontend engineering (spec-driven development, context engineering, multi-agent orchestration, agent skills, MCP), semantic HTML and accessibility, frustration-free UX, design systems. Technology-agnostic: Angular, React, Vue.js, Astro and others. Lecturer at HAWK Hildesheim for 11 years (~660 students), podcast pioneer since 2005 (Technikwürze). Languages: German (native), English.
 
 Every page listed below is a clean Markdown version of the corresponding HTML page (remove `index.html.md` for the HTML URL). The German pages share the same content; their English Markdown version is linked via `<link rel="alternate" type="text/markdown">`.
 
 ## Profile
 
 - [Home](https://davideiken.de/en/index.html.md): Introduction and positioning
-- [Engineering](https://davideiken.de/en/engineering/index.html.md): AI-native workflow, teaching, podcast, open source
+- [Engineering](https://davideiken.de/en/engineering/index.html.md): AI-first workflow, teaching, podcast, open source
 - [Experience](https://davideiken.de/en/experience/index.html.md): Career timeline since 1993
 - [Startseite (DE)](https://davideiken.de/): German version of the introduction
 
