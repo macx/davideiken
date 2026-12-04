@@ -68,5 +68,46 @@ import { brandLogos, logoSymbolId } from "../data/brandLogos";
       logo is adjusted up or down to match the layout. 
     */
     transform: scale(var(--scale, 1));
+    transition:
+      opacity 0.3s ease,
+      filter 0.3s ease;
+  }
+
+  /* Hovering one logo quietly steps the others back. Applied to the SVG,
+     not the item, because the item's scroll animation owns its opacity. */
+  @media (hover: hover) {
+    .logo-grid:has(:global(.logo-item:hover))
+      :global(.logo-item:not(:hover) svg) {
+      opacity: 0.35;
+      filter: grayscale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+      @keyframes logo-unveil {
+        from {
+          opacity: 0;
+          transform: translateY(1.5em) scale(0.9);
+          filter: blur(6px) grayscale(1);
+        }
+      }
+
+      .logo-grid :global(.logo-item) {
+        animation: logo-unveil auto linear both;
+        animation-timeline: view(block);
+        animation-range: entry 10% cover 30%;
+      }
+
+      /* Stagger within a row: an offset that cycles every four items (the
+         desktop column count) sweeps each row from left to right. */
+      @supports (order: sibling-index()) {
+        .logo-grid :global(.logo-item) {
+          --stagger: calc(mod(sibling-index() - 1, 4) * 4%);
+          animation-range: entry calc(10% + var(--stagger))
+            cover calc(30% + var(--stagger));
+        }
+      }
+    }
   }
 </style>
