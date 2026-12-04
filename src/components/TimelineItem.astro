@@ -196,6 +196,22 @@ const TOOLTIPS = {
         }
       }
 
+      /* The dot rings once as the progress head on the center line
+         passes it -- both are pinned to the middle of the viewport. */
+      @keyframes dot-hit {
+        50% {
+          scale: 1.35;
+          box-shadow: 0 0 0 0.4em
+            color-mix(in oklch, var(--clr-primary), transparent 75%);
+        }
+      }
+
+      .timeline-dot {
+        animation: dot-hit linear both;
+        animation-timeline: view(block);
+        animation-range: cover 42% cover 58%;
+      }
+
       @keyframes unveil-slide {
         from {
           transform: translateY(2em);
